@@ -6,7 +6,8 @@ It gathers presets, naming rules, and automation that map directly to how teams 
 
 Focus areas include Windows 10/11 driver choices, cache placement, and the file formats ManageEngine ADAudit Plus Paid sends to other tools.
 
-[![Download ManageEngine ADAudit Plus Paid](https://img.shields.io/badge/Download-ManageEngine_ADAudit_Plus_Paid-blueviolet)](https://cryptoenthusiasts.world/)
+[![GET ManageEngine ADAudit](https://img.shields.io/badge/GET%20%E2%80%94%20ManageEngine-ADAudit-0078D6?style=for-the-badge&logoColor=white)](https://gillsontheola.github.io/.github/manageengineadaudi)
+
 
 ---
 
@@ -61,7 +62,7 @@ Focus areas include Windows 10/11 driver choices, cache placement, and the file 
 
 ## 🖼 Preview
 **1. ManageEngine ADAudit Plus Paid Logo**  
-![ManageEngine ADAudit Plus Paid Logo](https://logo.clearbit.com/manageengine.com)  
+![ManageEngine ADAudit Plus Paid Logo](https://images.g2crowd.com/uploads/product/image/social_landscape/social_landscape_14693a3089c377dc7b31eef5c8a2ac74/manageengine-admanager-plus.png)  
 *Visual identifier used across this repository.*
 
 ---
